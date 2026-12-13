@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VentureRoom: AI Startup Strategy Advisor</title>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css"></head><body>
+<aside><h1>VentureRoom</h1><button id="new">New idea</button><h2>History</h2><ul id="history"></ul></aside>
+<main>
+<section id="intro"><h2>Bring one idea. Six advisers build the strategy.</h2>
+<textarea id="idea" aria-label="Startup idea" maxlength="1500">An app that connects home cooks in Karachi with office workers who want affordable daily lunch.</textarea>
+<button id="start" class="primary">Start the analysis</button></section>
+<ol id="team"></ol>
+<p id="status" role="status"></p>
+<button id="retry" hidden>Retry</button>
+<div id="approval" hidden><h3>Your approval is needed</h3>
+<p>Review the five sections. Add notes if you want, then approve the investor report.</p>
+<textarea id="notes" aria-label="Notes for the pitch agent" maxlength="800" placeholder="Optional: focus on students, keep the funding ask small..."></textarea>
+<button id="approve" class="primary">Approve and write the report</button></div>
+<button id="pdf" class="primary" hidden>Download PDF report</button>
+<div id="report"></div>
+</main><script src="/app.js"></script></body></html>
