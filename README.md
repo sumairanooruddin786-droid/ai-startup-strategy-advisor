@@ -2,7 +2,7 @@
 
 A multi-agent system that turns a startup idea into an investor-ready strategy, built with LangGraph, LangChain, Groq and FastAPI.
 
-**Live demo:** ADD_VERCEL_LINK  |  **API docs:** ADD_VERCEL_LINK/docs
+**Live demo:** ("https://ai-startup-strategy-advisor.vercel.app")
 
 ![ Home ](docs/screenshots/home.png)
 
